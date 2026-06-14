@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.example.lab3.MainController">
+
+    <center>
+        <ImageView fx:id="imageView"
+                   fitWidth="700"
+                   fitHeight="450"
+                   preserveRatio="true"/>
+    </center>
+
+    <bottom>
+        <VBox spacing="10">
+
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+
+            <HBox spacing="10">
+
+                <Button text="&lt;&lt;" fx:id="firstButton"/>
+
+                <Button text="&lt;" fx:id="previousButton"/>
+
+                <Label fx:id="positionLabel"
+                       text="0 из 0"/>
+
+                <Button text="&gt;" fx:id="nextButton"/>
+
+                <Button text="&gt;&gt;" fx:id="lastButton"/>
+
+            </HBox>
+
+            <HBox spacing="10">
+
+                <Button text="Открыть папку"
+                        fx:id="openFolderButton"/>
+
+                <Label text="Фильтр:"/>
+
+                <ComboBox fx:id="filterBox"/>
+
+                <Button text="Автопросмотр"
+                        fx:id="slideshowButton"/>
+
+            </HBox>
+
+            <VBox spacing="5">
+
+                <Label fx:id="fileNameLabel"
+                       text="Имя файла"/>
+
+                <Label fx:id="fileSizeLabel"
+                       text="Размер файла"/>
+
+                <Label fx:id="exifLabel"
+                       text="EXIF информация"/>
+
+            </VBox>
+
+        </VBox>
+    </bottom>
+
+</BorderPane>
