@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.shape.Circle?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.GameController">
+
+    <top>
+        <VBox spacing="5">
+
+            <padding>
+                <Insets top="10" left="10"/>
+            </padding>
+
+            <Label fx:id="scoreLabel"
+                   text="Счет: 0"/>
+
+            <Label fx:id="statusLabel"
+                   text="Игра активна"/>
+
+            <Label fx:id="speedLabel"
+                   text="Скорость: 5"/>
+
+        </VBox>
+    </top>
+
+    <center>
+        <Pane fx:id="gamePane"
+              prefWidth="800"
+              prefHeight="600"
+              onMouseClicked="#handlePauseClick"
+              onMouseMoved="#handleMouseMove">
+
+            <Circle fx:id="ball"
+                    radius="30"
+                    layoutX="400"
+                    layoutY="300"
+                    onMouseClicked="#handleBallClick"/>
+
+        </Pane>
+    </center>
+
+</BorderPane>
