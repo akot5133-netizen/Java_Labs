@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controller.ConverterController"
+      spacing="10"
+      alignment="CENTER">
+
+    <padding>
+        <Insets top="20"
+                right="20"
+                bottom="20"
+                left="20"/>
+    </padding>
+
+    <Label text="Конвертер цветовых моделей"/>
+
+    <TextField fx:id="inputField"
+               promptText="255,0,0 или #FF0000"/>
+
+    <ComboBox fx:id="fromBox"/>
+
+    <ComboBox fx:id="toBox"/>
+
+    <Button text="Конвертировать"
+            onAction="#handleConvert"/>
+
+    <Label fx:id="resultLabel"
+           text="Результат"/>
+
+</VBox>
